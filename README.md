@@ -31,19 +31,6 @@ KAS-projektet er udviklet som en del af undervisningen på første semester. For
 - Læs evt. kommentarer i kildekoden for forståelse
 - Kør programmerne direkte fra IDE’en
 
-## Eksempler på brug
-
-Her kan du f.eks. vise, hvordan man kører et program eller resultatet af en opgave:
-
-```java
-// Eksempel på at køre en KAS-opgave
-public class Main {
-    public static void main(String[] args) {
-        System.out.println("Velkommen til KAS-projektet!");
-    }
-}
-```
-
 ## Bidrag
 
 Har du forslag eller ønsker du at bidrage?  
